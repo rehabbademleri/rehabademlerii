@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F7EFE6"/>
+  <g transform="translate(120,90)">
+    <ellipse cx="160" cy="160" rx="140" ry="90" fill="#C59D5F"/>
+    <ellipse cx="150" cy="150" rx="100" ry="60" fill="#6D432B"/>
+    <text x="10" y="260" font-family="Poppins, sans-serif" font-size="22" fill="#3b2b20">Reha Badem Şekerleri</text>
+  </g>
+</svg>
